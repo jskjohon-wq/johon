@@ -1,0 +1,17 @@
+# 排除临时和隐私文件
+sessions/
+telemetry/
+session-env/
+shell-snapshots/
+cache/
+ide/
+plans/
+tasks/
+.DS_Store
+*.local.json
+cc-studio.*.json
+.agents/
+backups/
+file-history/
+plugins/
+projects/
