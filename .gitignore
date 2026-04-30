@@ -1,4 +1,6 @@
 # 排除临时和隐私文件
+settings.json
+history.jsonl
 sessions/
 telemetry/
 session-env/
